@@ -5,14 +5,12 @@ description: "A guide to how Telivy grades AI usage"
 
 <AccordionGroup>
   <Accordion title="How is the AI Exposure Score Calculated?">
-    The score is based on three key factors:
+    The score is based on two key factors:
 
-    - Tool Usage Volume (T): How many AI tools are being used?
-      - The more AI tools in use, the higher the risk exposure.
-    - Risk of Exploitation (R): Are these tools vulnerable to attacks?
-      - Evaluates how prevalent usage is among employees and whether those tools have known vulnerabilities (v2)
-    - Security Controls (S): Are security measures in place? (v2)
-      - If access controls, MFA, encryption, monitoring, DLP practices are in place, the risk score decreases
+    - Tool Usage Volume (T): How many distinct AI tools are being used?
+      - The more AI tools in use, the higher the risk exposure.
+    - Risk of Exploitation (R): How widely are those tools used across the organization?
+      - The higher the share of employees using AI tools, the higher the exposure.
   </Accordion>
 
   <Accordion title="How to Interpret the Score">
@@ -20,9 +18,9 @@ description: "A guide to how Telivy grades AI usage"
 
     | Score Range | Risk Level | Meaning |
     | --- | --- | --- |
-    | **0-20** | **Low (Green)** | Minimal AI risk exposure, strong security controls. |
-    | **21-50** | **Moderate (Yellow)** | Some AI risk, but manageable with improvements |
-    | **51-80** | **High (Orange)** | Significant AI exposure, potential security risks. |
-    | **81-100** | **Critical (Red)** | Major AI security gaps, immediate action required. |
+    | **0-20** | **Low (Green)** | Minimal AI tool usage across the organization. |
+    | **21-50** | **Moderate (Yellow)** | Some AI exposure, but manageable with improvements |
+    | **51-80** | **High (Orange)** | Significant AI exposure, potential security risks. |
+    | **81-100** | **Critical (Red)** | Extensive AI tool exposure, immediate attention warranted. |
   </Accordion>
 </AccordionGroup>
